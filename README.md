@@ -28,6 +28,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Cloudflare Announcement of the x402 Foundation](https://blog.cloudflare.com/x402/)
 
 ### Ecosystem
+
+- [Almighty 3D](https://almighty.you) - Pay-per-call AI text-to-3D and image-to-3D GLB generation API (`POST /api/v1/generate-3d`, $1.00 USD via x402 Base USDC and Stripe MPP Tempo USDC.e, no API keys) with free status polling, OpenAPI 3.1 discovery, and a keyless 3D pipeline MCP server. ([OpenAPI](https://almighty.you/openapi.json) | [x402scan](https://www.x402scan.com/server/86a8f44c-d080-46d7-aa2c-68c4e2255b25))
 - [x402Scan](https://x402scan.com/) - Analytics and overview of the x402 ecosystem.
 - [AgentZone](https://agentzone.fun/) - Unified explorer for trustless AI agents, combining ERC-8004 identity, x402 payment history, reputation signals, and live service status across Base and Arbitrum.
 - [AgentStatus](https://github.com/EvanRMora/agentstatus) - Heartbeat and cron monitoring API for AI agents with x402 micropayments, MCP tools, and multi-channel alerts.
